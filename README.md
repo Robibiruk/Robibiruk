@@ -21,7 +21,7 @@
 - ⚡ Architecting local-first AI assistants, autonomous Telegram workflows, and developer telemetry tools.
 - ⚡ Full-stack execution across Python (FastAPI), TypeScript/React, Three.js/WebGL, and PostgreSQL.
 - ⚡ Obsessed with deterministic design, high-performance web deployment, and open-source craft.
-- 🛰️ **Live Language Telemetry:** **TypeScript** (30.0%), **Jupyter Notebook** (28.2%), **Python** (20.5%), **JavaScript** (8.5%)
+- 🛰️ **Live Language Telemetry:** **Jupyter Notebook** (33.4%), **Python** (24.2%), **TypeScript** (18.1%), **JavaScript** (10.0%)
 
 ---
 
